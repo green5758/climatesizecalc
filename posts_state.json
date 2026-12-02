@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-01",
-  "next_index": 75,
+  "last_run_date": "2026-12-02",
+  "next_index": 78,
   "published_articles": [
     {
       "index": 0,
@@ -451,6 +451,24 @@
       "slug": "review-cooperhunter-9000-btu-21-seer2-ductless-mini-split-heat-pump-master-bedroom-75",
       "date": "2026-12-01",
       "title": "Cooper&Hunter 9,000 BTU 21-SEER2 Ductless Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 75,
+      "slug": "review-midea-12000-btu-20-seer2-inverter-mini-split-system-master-bedroom-76",
+      "date": "2026-12-02",
+      "title": "Midea 12,000 BTU 20-SEER2 Inverter Mini-Split System Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 76,
+      "slug": "review-senville-12000-btu-20-seer2-inverter-mini-split-system-master-bedroom-77",
+      "date": "2026-12-02",
+      "title": "Senville 12,000 BTU 20-SEER2 Inverter Mini-Split System Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 77,
+      "slug": "review-lg-12000-btu-20-seer2-inverter-mini-split-system-master-bedroom-78",
+      "date": "2026-12-02",
+      "title": "LG 12,000 BTU 20-SEER2 Inverter Mini-Split System Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
     }
   ]
 }
