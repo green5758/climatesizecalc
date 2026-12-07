@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-06",
-  "next_index": 90,
+  "last_run_date": "2026-12-07",
+  "next_index": 93,
   "published_articles": [
     {
       "index": 0,
@@ -541,6 +541,24 @@
       "slug": "review-cooperhunter-12000-btu-20-seer2-inverter-mini-split-system-master-bedroom-90",
       "date": "2026-12-06",
       "title": "Cooper&Hunter 12,000 BTU 20-SEER2 Inverter Mini-Split System Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 90,
+      "slug": "review-midea-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-91",
+      "date": "2026-12-07",
+      "title": "Midea 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 91,
+      "slug": "review-senville-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-92",
+      "date": "2026-12-07",
+      "title": "Senville 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 92,
+      "slug": "review-lg-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-93",
+      "date": "2026-12-07",
+      "title": "LG 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
     }
   ]
 }
