@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-09",
-  "next_index": 99,
+  "last_run_date": "2026-12-10",
+  "next_index": 102,
   "published_articles": [
     {
       "index": 0,
@@ -595,6 +595,24 @@
       "slug": "review-hisense-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-99",
       "date": "2026-12-09",
       "title": "Hisense 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 99,
+      "slug": "review-whynter-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-100",
+      "date": "2026-12-10",
+      "title": "Whynter 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 100,
+      "slug": "review-friedrich-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-101",
+      "date": "2026-12-10",
+      "title": "Friedrich 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 101,
+      "slug": "review-honeywell-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-102",
+      "date": "2026-12-10",
+      "title": "Honeywell 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
     }
   ]
 }
