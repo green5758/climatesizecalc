@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-10",
-  "next_index": 102,
+  "last_run_date": "2026-12-11",
+  "next_index": 105,
   "published_articles": [
     {
       "index": 0,
@@ -613,6 +613,24 @@
       "slug": "review-honeywell-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-102",
       "date": "2026-12-10",
       "title": "Honeywell 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 102,
+      "slug": "review-blueair-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-103",
+      "date": "2026-12-11",
+      "title": "Blueair 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 103,
+      "slug": "review-delonghi-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-104",
+      "date": "2026-12-11",
+      "title": "De'Longhi 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 104,
+      "slug": "review-cooperhunter-18000-btu-15-ton-230v-mini-split-heat-pump-master-bedroom-105",
+      "date": "2026-12-11",
+      "title": "Cooper&Hunter 18,000 BTU (1.5-Ton) 230V Mini-Split Heat Pump Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
     }
   ]
 }
