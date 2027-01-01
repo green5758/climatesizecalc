@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-31",
-  "next_index": 165,
+  "last_run_date": "2027-01-01",
+  "next_index": 168,
   "published_articles": [
     {
       "index": 0,
@@ -991,6 +991,24 @@
       "slug": "review-cooperhunter-320-cfm-cadr-true-hepa-h13-air-purifier-master-bedroom-165",
       "date": "2026-12-31",
       "title": "Cooper&Hunter 320 CFM CADR True HEPA H13 Air Purifier Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 165,
+      "slug": "review-midea-420-cfm-cadr-extra-large-room-hepa-carbon-purifier-master-bedroom-166",
+      "date": "2027-01-01",
+      "title": "Midea 420 CFM CADR Extra-Large Room HEPA + Carbon Purifier Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 166,
+      "slug": "review-senville-420-cfm-cadr-extra-large-room-hepa-carbon-purifier-master-bedroom-167",
+      "date": "2027-01-01",
+      "title": "Senville 420 CFM CADR Extra-Large Room HEPA + Carbon Purifier Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 167,
+      "slug": "review-lg-420-cfm-cadr-extra-large-room-hepa-carbon-purifier-master-bedroom-168",
+      "date": "2027-01-01",
+      "title": "LG 420 CFM CADR Extra-Large Room HEPA + Carbon Purifier Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
     }
   ]
 }
