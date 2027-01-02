@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2027-01-01",
-  "next_index": 168,
+  "last_run_date": "2027-01-02",
+  "next_index": 171,
   "published_articles": [
     {
       "index": 0,
@@ -1009,6 +1009,24 @@
       "slug": "review-lg-420-cfm-cadr-extra-large-room-hepa-carbon-purifier-master-bedroom-168",
       "date": "2027-01-01",
       "title": "LG 420 CFM CADR Extra-Large Room HEPA + Carbon Purifier Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 168,
+      "slug": "review-pioneer-420-cfm-cadr-extra-large-room-hepa-carbon-purifier-master-bedroom-169",
+      "date": "2027-01-02",
+      "title": "Pioneer 420 CFM CADR Extra-Large Room HEPA + Carbon Purifier Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 169,
+      "slug": "review-homelabs-420-cfm-cadr-extra-large-room-hepa-carbon-purifier-master-bedroom-170",
+      "date": "2027-01-02",
+      "title": "hOmeLabs 420 CFM CADR Extra-Large Room HEPA + Carbon Purifier Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
+    },
+    {
+      "index": 170,
+      "slug": "review-coway-420-cfm-cadr-extra-large-room-hepa-carbon-purifier-master-bedroom-171",
+      "date": "2027-01-02",
+      "title": "Coway 420 CFM CADR Extra-Large Room HEPA + Carbon Purifier Review: Tested for Master Bedroom & Light-Sleeper Acoustic Comfort"
     }
   ]
 }
